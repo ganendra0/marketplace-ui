@@ -1,0 +1,23 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root {
+  --warm-ivory: 248 243 239;
+  --pure-white: 255 255 255;
+  --soft-blush: 232 200 198;
+  --dusty-rose: 201 155 155;
+  --champagne-beige: 233 221 210;
+  --mocha-brown: 109 85 82;
+  --deep-espresso: 48 40 39;
+  --rosewood-cta: 137 91 96;
+  --space-small: 8px;
+  --space-medium: 16px;
+  --space-large: 24px;
+  --space-section: clamp(56px, 7vw, 88px);
+}
+@layer base{body{@apply bg-ivory text-espresso font-sans antialiased}h1,h2,h3{@apply font-serif font-medium leading-[1.05]}:focus-visible{@apply outline outline-2 outline-offset-2 outline-rosewood}}
+@layer components{
+  .field{@apply w-full border border-line bg-white p-3 text-espresso;min-height:48px}
+  .wrap{@apply mx-auto w-full max-w-[1280px] px-4 sm:px-5 lg:px-8}
+  .section-y{padding-block:var(--space-section)}
+  .section-bottom{padding-bottom:var(--space-section)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
